@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Luiz 👋
 
-<!--
-**luizps7/luizps7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student focused on building systems and real-world applications.
 
-Here are some ideas to get you started:
+Currently working as an IT intern in a large-scale corporate environment, gaining hands-on experience with infrastructure, critical systems, and technical processes. In parallel, I develop independent projects focused on back-end development, APIs, databases, and deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🎯 My goal is to grow as a software engineer and transition into roles focused on development and systems.
+
+### Tech & Tools
+- Python, JavaScript, SQL  
+- Back-end development & APIs  
+- Databases & system design  
+- Git & GitHub  
+
+📍 Curitiba, Brazil  
+🚀 Always learning and building
+
 -->
